@@ -4,6 +4,8 @@
 //var surname = Console.ReadLine();
 //Console.WriteLine("Hi, " + name + " " + surname + " happy to see you");
 
+
+
 //Console.Write("What year were you born: ");
 //var year = Convert.ToInt16(Console.ReadLine());
 //int age = 2026 - year;
@@ -24,6 +26,8 @@
 //    Console.WriteLine("Do you even exist?");
 //}
 
+
+
 //Console.Write("What year were you born: ");
 //var year = Convert.ToInt16(Console.ReadLine());
 //var age = DateTime.Today.Year - year;
@@ -41,6 +45,8 @@
 //    age--;
 //}
 //Console.WriteLine("You're " + age)
+
+
 
 //            Console.Write("Enter Number ");
 //var number = Convert.ToInt16(Console.ReadLine());
@@ -69,6 +75,8 @@
 //        break;
 //}
 
+
+
 //Console.Write("Enter Your Points ");
 //var points = Convert.ToInt16(Console.ReadLine());
 //switch (points)
@@ -89,6 +97,8 @@
 //        Console.WriteLine("Negative Points");
 //        break;
 //}
+
+
 
 //Console.Write("Enter First Number ");
 //var Num1 = Convert.ToInt16(Console.ReadLine());
@@ -119,10 +129,14 @@
 //        break;
 //}
 
+
+
 //for (int i = 0; i <= 100; i++)
 //{
 //    Console.WriteLine(i + " ");
 //}
+
+
 
 //Console.Write("Enter First Number ");
 //var Num1 = Convert.ToInt16(Console.ReadLine());
@@ -134,6 +148,8 @@
 //    Sum += i;
 //}
 //Console.WriteLine(Sum);
+
+
 
 //Console.Write("Enter First Number ");
 //var Num1 = Convert.ToInt16(Console.ReadLine());
@@ -154,12 +170,16 @@
 //    Console.WriteLine("Biggest Number is " + Num3);
 //}
 
+
+
 //Console.Write("Enter Your Number ");
 //var Num = Convert.ToInt16(Console.ReadLine());
 //for (int MultBy = 0; MultBy <= 10; MultBy++)
 //{
 //    Console.WriteLine(Num + " x " + MultBy + " = " + (Num * MultBy) + " ");
 //}
+
+
 
 //for (int Num = 0; Num <= 10; Num++)
 //{

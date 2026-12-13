@@ -4,6 +4,8 @@
 //        Sum += i;
 //Console.Write(Sum);
 
+
+
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
 //int Check = 0;
@@ -15,6 +17,8 @@
 //else
 //    Console.WriteLine("Not Prime");
 
+
+
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
 //int Place = 1;
@@ -22,11 +26,13 @@
 //    Place *= 10;
 //while (Place >= 1)
 //{
-//    int Digit = Num / Place;         
-//    Console.WriteLine(Digit * Place);
-//    Num %= Place;                    
-//    Place /= 10;                     
+//    int Digit = Num / Place;
+//    Console.WriteLine(Digit);
+//    Num %= Place;
+//    Place /= 10;
 //}
+
+
 
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
@@ -38,6 +44,8 @@
 //else
 //    Console.Write("Not a Power of 2");
 
+
+
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
 //int Count = 0;
@@ -46,11 +54,15 @@
 //        Count++;
 //Console.WriteLine(Count);
 
+
+
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
 //for (int i = 1; i <= Num; i++)
 //    if (Num % i == 0)
 //        Console.WriteLine(i);
+
+
 
 //Console.Write("Enter First Number ");
 //int Num1 = Convert.ToInt32(Console.ReadLine());
@@ -64,6 +76,8 @@
 //    Console.WriteLine("-1");
 //else
 //    Console.WriteLine(Max);
+
+
 
 //Console.Write("Enter First Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
@@ -80,6 +94,8 @@
 //}
 //Console.Write(Multi);
 
+
+
 //Console.Write("Enter First Number ");
 //int Num1 = Convert.ToInt32(Console.ReadLine());
 //Console.Write("Enter Second Number ");
@@ -94,6 +110,8 @@
 //else
 //    Min = Num3;
 //Console.Write(Num1 + Num2 + Num3 - Min);
+
+
 
 //Console.Write("Enter First Number ");
 //int Num1 = Convert.ToInt32(Console.ReadLine());

@@ -10,6 +10,8 @@
 //}
 //Divisible(int.Parse(Console.ReadLine()));
 
+
+
 //int Singles(int num1, int num2)
 //{
 //    int count = 0;
@@ -24,6 +26,8 @@
 //    return count;
 //}
 //Console.WriteLine(Singles(int.Parse(Console.ReadLine()), int.Parse(Console.ReadLine())));
+
+
 
 //int SinglesSum(int num1, int num2)
 //{
@@ -40,6 +44,8 @@
 //}
 //Console.WriteLine(SinglesSum(int.Parse(Console.ReadLine()), int.Parse(Console.ReadLine())));
 
+
+
 //string Primes(int num)
 //{
 //    int check = 0;
@@ -52,6 +58,8 @@
 //        return "Not Prime";
 //}
 //Console.Write(Primes(int.Parse(Console.ReadLine())));
+
+
 
 //int[] array = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 //int SumOfEvens(int[] array)
@@ -77,6 +85,13 @@
 //}
 //Square(int.Parse(Console.ReadLine()));
 
+
+
+//void Square(int num) { Console.WriteLine("The square of " + num + " is " + (num * num)); }
+//Square(int.Parse(Console.ReadLine()));
+
+
+
 //int[] array = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 //int[] SquareArray(int[] array)
 //{
@@ -91,6 +106,8 @@
 //    Console.Write(num + " ");
 //}
 
+
+
 //string SpaceRemover(string word)
 //{
 //    string result = "";
@@ -104,6 +121,8 @@
 //    return result;
 //}
 //Console.WriteLine("Text without spaces " + SpaceRemover(Console.ReadLine()));
+
+
 
 //int[] nums = [1, 5, 7];
 //int[] Append(int[] nums, int num)
@@ -149,6 +168,8 @@
 //    Console.Write(num + " ");
 //}
 
+
+
 //List<int> nums = new List<int> { 4, 5, 6, 7, 2, 3 };
 //void RemoveSmallest(List<int> nums)
 //{
@@ -168,6 +189,8 @@
 //{
 //    Console.Write(num + " ");
 //}
+
+
 
 //string word = Console.ReadLine();
 //char FirstNonRepeated(string word)
@@ -196,6 +219,8 @@
 //}
 //Console.Write("First non-repeated letter is " + FirstNonRepeated(word) + " ");
 
+
+
 //Console.Write("Enter Starting Number ");
 //int num1 = int.Parse(Console.ReadLine());
 //Console.Write("Enter Ending Number ");
@@ -215,6 +240,8 @@
 //    }
 //}
 //Palindrome(num1, num2);
+
+
 
 //string word = Console.ReadLine();
 //char mostRepeated = ' ';
@@ -243,6 +270,8 @@
 //}
 //MostRepeated(word);
 
+
+
 //string RemoveSpaces(string word)
 //{
 //    string result = "";
@@ -256,6 +285,8 @@
 //    return result;
 //}
 //Console.WriteLine("Text without spaces " + RemoveSpaces(Console.ReadLine()));
+
+
 
 //string[] names = ["Charlie", "Benjamin", "Donald", "Jeffrey", "George"];
 //char search = char.Parse(Console.ReadLine());
@@ -277,6 +308,8 @@
 //}
 //Console.WriteLine("Searched for " + search + ", found " + CountInNames(names, search) + " times");
 
+
+
 //string RemoveBeginningSpaces(string word)
 //{
 //    string result = "";
@@ -292,6 +325,8 @@
 //    return result;
 //}
 //Console.WriteLine("Text with only spaces at the beginning removed " + RemoveBeginningSpaces(Console.ReadLine()));
+
+
 
 //int Calculate(int num1, char op, int num2)
 //{
@@ -328,6 +363,8 @@
 //}
 //Calculator();
 
+
+
 //int CountLetter(string word, char letter)
 //{
 //    int check = 0;
@@ -344,6 +381,8 @@
 //if (check > 0) Console.WriteLine("Searched for A, found " + check + " times");
 //else Console.WriteLine("Searched for A, not found");
 
+
+
 //int Square(int num)
 //{
 //    return num * num;
@@ -359,6 +398,8 @@
 //    Console.WriteLine("Number squared is " + Square(num));
 //}
 //EvenNumber();
+
+
 
 //string GetHours(string word)
 //{

@@ -18,6 +18,8 @@
 //    Console.Write(num + " ");
 //}
 
+
+
 //List<int> nums = new List<int> { 4, 5, 6, 7, 2, 3 };
 //int min = nums[0];
 //for (int i = 0; i < nums.Count - 1; i++)
@@ -33,6 +35,8 @@
 //{
 //    Console.Write(num + " ");
 //}
+
+
 
 //string word = Console.ReadLine();
 //char noRepeated = ' ';
@@ -57,6 +61,8 @@
 //}
 //Console.Write("First non-repeated letter is " + noRepeated + " ");
 
+
+
 //Console.Write("Enter Starting Number ");
 //int num1 = int.Parse(Console.ReadLine());
 //Console.Write("Enter Ending Number ");
@@ -72,6 +78,8 @@
 //    if (check == reversed)
 //        Console.WriteLine(i + " Is Palindrome");
 //}
+
+
 
 //string word = Console.ReadLine();
 //char mostRepeated = ' ';
@@ -94,6 +102,8 @@
 //}
 //Console.Write("Most repeated character is " + mostRepeated + ", found " + maxCount + " times");
 
+
+
 //string word = Console.ReadLine();
 //string result = "";
 //for (int i = 0; i < word.Length; i++)
@@ -104,6 +114,8 @@
 //    }
 //}
 //Console.WriteLine("Text without spaces " + result);
+
+
 
 //string[] names = ["Charlie", "Benjamin", "Donald", "Jeffrey", "George"];
 //char search = char.Parse(Console.ReadLine());
@@ -121,6 +133,8 @@
 //}
 //Console.WriteLine("Searched for " + search + ", found " + count + " times");
 
+
+
 //string word = Console.ReadLine();
 //string result = "";
 //bool removed = false;
@@ -133,6 +147,8 @@
 //    }
 //}
 //Console.WriteLine("Text with only spaces at the beginning removed " + result);
+
+
 
 //int num1 = int.Parse(Console.ReadLine());
 //char op = char.Parse(Console.ReadLine());
@@ -159,6 +175,8 @@
 //        break;
 //}
 
+
+
 //string word = Console.ReadLine();
 //char search = 'A';
 //int check = 0;
@@ -172,6 +190,8 @@
 //if (check > 0) Console.WriteLine("Searched for " + search + ", found " + check + " times");
 //else Console.WriteLine("Searched for " + search + ", not found");
 
+
+
 //int num = int.Parse(Console.ReadLine());
 //while (num < 0 || num % 2 == 1)
 //{
@@ -179,6 +199,8 @@
 //    num = int.Parse(Console.ReadLine());
 //}
 //Console.WriteLine("Number squared is " + num * num);
+
+
 
 //string word = Console.ReadLine();
 //switch (word)

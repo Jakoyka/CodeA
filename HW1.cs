@@ -5,12 +5,16 @@
 //else
 //    Console.WriteLine("Not Divisible");
 
+
+
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
 //if (Num >= 10 && Num <= 15)
 //    Console.Write("Yes");
 //else
 //    Console.Write("No");
+
+
 
 //Console.Write("Enter Your Number ");
 //int Num = Convert.ToInt32(Console.ReadLine());
